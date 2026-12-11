@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 199,
     "timeDay": 221,
-    "timeWeek": 191,
-    "timeMonth": 177,
+    "timeWeek": 153,
+    "timeMonth": 174,
     "timeYear": 199,
     "dailyMinutesDown": {}
   },
@@ -30,8 +30,8 @@
     "uptimeYear": "100.00%",
     "time": 215,
     "timeDay": 229,
-    "timeWeek": 505,
-    "timeMonth": 332,
+    "timeWeek": 541,
+    "timeMonth": 254,
     "timeYear": 215,
     "dailyMinutesDown": {}
   },
@@ -48,8 +48,8 @@
     "uptimeYear": "100.00%",
     "time": 169,
     "timeDay": 210,
-    "timeWeek": 135,
-    "timeMonth": 155,
+    "timeWeek": 125,
+    "timeMonth": 152,
     "timeYear": 169,
     "dailyMinutesDown": {}
   },
@@ -58,17 +58,19 @@
     "url": "https://previewer.atlasimex.es/health.json",
     "icon": "https://icons.duckduckgo.com/ip3/previewer.atlasimex.es.ico",
     "slug": "3-d-previewer",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 262,
-    "timeDay": 187,
-    "timeWeek": 216,
-    "timeMonth": 248,
-    "timeYear": 262,
-    "dailyMinutesDown": {}
+    "time": 264,
+    "timeDay": 348,
+    "timeWeek": 250,
+    "timeMonth": 255,
+    "timeYear": 264,
+    "dailyMinutesDown": {
+      "2026-12-11": 0
+    }
   }
 ]
